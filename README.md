@@ -159,11 +159,7 @@ All dependencies are listed in `requirements.txt`. Key libraries include:
 - Activate the virtual environment
 - Install all requirements: `pip install -r requirements.txt`
 
-## License
 
-[Add your license here]
 
-## Contributing
 
-[Add contribution guidelines if applicable]
 
